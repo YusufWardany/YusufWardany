@@ -1,215 +1,188 @@
-# Hi, I'm Yusuf Wardany 👋
+<!--
+  AFTER YOU DEPLOY THE PORTFOLIO
+  1. Search this file for PORTFOLIO_URL_HERE (it appears twice) and replace it with your link.
+  2. Remove the comment markers around each PORTFOLIO block (the line that opens the comment and the line that closes it).
+-->
 
-### 🛡️ Blue Team | SOC Operations | Incident Response | Threat Hunting
+<div align="center">
 
-**Computer Engineering · Cybersecurity**
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0b1a45&text=Yusuf%20Wardany&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=Think%20like%20an%20attacker.%20Defend%20like%20a%20Blue%20Teamer.&descSize=18&descAlignY=60&animation=fadeIn" alt="Yusuf Wardany" width="100%" />
 
-> *Think like an attacker. Analyze like an engineer. Defend like a Blue Teamer.*
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=640&height=40&lines=Blue+Team;SOC+Operations;Incident+Response;Threat+Hunting" alt="Blue Team, SOC Operations, Incident Response, Threat Hunting" />
 
-I'm a **Computer Engineer** focused on **cybersecurity**, with a strong interest in Blue Team operations, threat detection, and incident investigation.
+<p>
+  <a href="https://www.linkedin.com/in/yusuf-wardany-8b5212296"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://x.com/Yusuf_Wardany"><img src="https://img.shields.io/badge/X-@Yusuf__Wardany-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="mailto:yusuf.yasser5454@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<!-- PORTFOLIO (uncomment after deploy)
+  <a href="PORTFOLIO_URL_HERE"><img src="https://img.shields.io/badge/Portfolio-Visit-22D3EE?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+-->
+</p>
 
-I'm always curious about what's happening behind a security alert. I enjoy analyzing logs, investigating suspicious activity, understanding attack techniques, and connecting the evidence to build a clearer picture of what happened.
+<img src="https://komarev.com/ghpvc/?username=YusufWardany&style=for-the-badge&color=2563eb&label=PROFILE+VIEWS" alt="Profile views" />
 
-I learn by doing, so most of my work here comes from hands-on labs, team projects, and tools I built to investigate and detect suspicious activity.
+</div>
+
+```console
+$ whoami
+yusuf wardany | blue team, soc operations, incident response
+
+$ cat about.txt
+Behind every alert there is a story.
+I rebuild it from the evidence: logs, endpoint telemetry and network traffic.
+I learn by doing: hands-on labs, team projects and tools I built myself.
+
+$ open to
+SOC analyst and incident response roles
+```
 
 ---
 
-## 🔍 What I'm Focused On
+## 🔍 What I Focus On
 
-- **SOC Operations:** security monitoring, alert triage, log analysis, incident investigation.
-- **Incident Response:** investigation workflow, evidence analysis, incident handling.
-- **Threat Detection & Hunting:** endpoint telemetry, IOC analysis, MITRE ATT&CK mapping.
-- **Network Security:** traffic analysis, firewall policies, network defense.
-- **Digital Forensics:** Windows and Linux security fundamentals, endpoint investigation, malware analysis basics.
-
-**Currently:** working through INE's eCIR and eCTHP learning tracks, and building my graduation project.
+| | |
+|:--|:--|
+| 🔔 **SOC Operations** | Security monitoring, alert triage, log analysis, incident investigation |
+| 🚨 **Incident Response** | Investigation workflow, evidence analysis, incident handling |
+| 🎯 **Threat Detection & Hunting** | Endpoint telemetry, IOC analysis, MITRE ATT&CK mapping |
+| 🌐 **Network Security** | Traffic analysis, firewall policies, network defense |
+| 🧬 **Digital Forensics** | Windows and Linux security fundamentals, endpoint investigation, malware analysis basics |
 
 ---
 
 ## 🧪 Hands-on SOC & IR Labs
 
-I keep sharpening my investigation skills on the main Blue Team training platforms: alert investigations, log and network analysis, and incident response scenarios. My public profiles are below.
+Alert investigations, log and network analysis, and incident response scenarios on the main Blue Team platforms.
 
 <p>
-  <a href="https://tryhackme.com/p/YusufWardany">
-    <img src="https://img.shields.io/badge/TryHackMe-Profile-212C42?style=for-the-badge&amp;logo=tryhackme&amp;logoColor=white" alt="TryHackMe profile" />
-  </a>
-  <a href="https://cyberdefenders.org/p/yusuf.yasser5454">
-    <img src="https://img.shields.io/badge/CyberDefenders-Profile-1F6FEB?style=for-the-badge" alt="CyberDefenders profile" />
-  </a>
-  <a href="https://app.letsdefend.io/user/YusufWardany">
-    <img src="https://img.shields.io/badge/LetsDefend-Profile-0A66C2?style=for-the-badge" alt="LetsDefend profile" />
-  </a>
+  <a href="https://tryhackme.com/p/YusufWardany"><img src="https://img.shields.io/badge/TryHackMe-Profile-212C42?style=for-the-badge&logo=tryhackme&logoColor=white" alt="TryHackMe" /></a>
+  <a href="https://cyberdefenders.org/p/yusuf.yasser5454"><img src="https://img.shields.io/badge/CyberDefenders-Profile-1F6FEB?style=for-the-badge" alt="CyberDefenders" /></a>
+  <a href="https://app.letsdefend.io/user/YusufWardany"><img src="https://img.shields.io/badge/LetsDefend-Profile-0A66C2?style=for-the-badge" alt="LetsDefend" /></a>
 </p>
-
-I'm also working through **INE's eCIR and eCTHP** tracks (see below).
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🛡️ SentinelView: Wazuh SIEM & Adversary Emulation
-**Team project · DEPI Incident Response training**
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/YusufWardany/depi-ir-Adversary-Emulation-Detection-Platform"><img src="https://github.com/YusufWardany/depi-ir-Adversary-Emulation-Detection-Platform/raw/main/docs/assets/gui_1.png" alt="SentinelView dashboard" /></a>
+<h3>🛡️ SentinelView</h3>
+<b>Wazuh SIEM and adversary emulation</b> · DEPI team project<br>
+Wazuh on AWS EC2, Windows and Ubuntu endpoints, ATT&CK emulation with Atomic Red Team, and a React dashboard. <b>My part:</b> the Ubuntu endpoint (SSH brute force <code>T1110.001</code>, account creation <code>T1136.001</code>).<br><br>
+<sub>Wazuh · AWS EC2 · Sysmon · Atomic Red Team · MITRE ATT&CK · React</sub><br>
+<a href="https://github.com/YusufWardany/depi-ir-Adversary-Emulation-Detection-Platform">View on GitHub</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/YusufWardany/FortiGate-Secure-Branch-Network"><img src="https://github.com/YusufWardany/FortiGate-Secure-Branch-Network/raw/main/screenshots/topology/eve-ng-topology.jpg" alt="EVE-NG topology with three FortiGate appliances and four Linux endpoints" /></a>
+<h3>🌐 FortiGate Secure Network Lab</h3>
+<b>Firewall and network security</b> · hands-on lab<br>
+Three FortiGate appliances and four Linux endpoints. Forward Traffic log triage, a validated web filter, and a write-up that says exactly what the evidence does and doesn’t prove.<br><br>
+<sub>FortiGate · EVE-NG · Firewall policies · Web filtering · Linux</sub><br>
+<a href="https://github.com/YusufWardany/FortiGate-Secure-Branch-Network">View on GitHub</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/YusufWardany/ton-iot-network-intrusion-detection-attack-analytics"><img src="https://github.com/YusufWardany/ton-iot-network-intrusion-detection-attack-analytics/raw/main/docs/readme/hero.png" alt="IoT intrusion detection dashboard overview" /></a>
+<h3>📡 IoT Intrusion Detection</h3>
+<b>Machine learning on network traffic</b> · data mining project<br>
+211,043 flows and 48 features. <b>F1 0.999</b> with <b>0.45%</b> false alarms on 38,095 flows unseen in training, plus a 13-page Streamlit dashboard.<br><br>
+<sub>Python · scikit-learn · Streamlit · Plotly · pytest · GitHub Actions</sub><br>
+<a href="https://yusufwardany-ton-iot-network-intrusion-detection-att-app-3fjv28.streamlit.app/">Live demo</a> · <a href="https://github.com/YusufWardany/ton-iot-network-intrusion-detection-attack-analytics">GitHub</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/YusufWardany/SOC-Lateral-Movement-Analyzer"><img src="https://github.com/YusufWardany/SOC-Lateral-Movement-Analyzer/raw/main/screenshots/web_01_overview.png" alt="SOC Lateral Movement Analyzer dashboard" /></a>
+<h3>🕸️ Lateral Movement Analyzer</h3>
+<b>Attack scope and cheapest attack path</b> · AIE111 final project<br>
+Models a company network as a weighted graph and compares BFS with Uniform Cost Search. UCS total cost <b>64 vs 79</b>. 16 automated tests on every push.<br><br>
+<sub>Python · BFS · Uniform cost search · GitHub Actions</sub><br>
+<a href="https://github.com/YusufWardany/SOC-Lateral-Movement-Analyzer">View on GitHub</a>
+</td>
+</tr>
+</table>
 
-<p align="center">
-  <img src="https://github.com/YusufWardany/depi-ir-Adversary-Emulation-Detection-Platform/raw/main/docs/assets/gui_1.png" alt="SentinelView dashboard" width="85%" />
-</p>
-
-An end-to-end detection lab: a **Wazuh SIEM on AWS EC2**, Windows 11 and Ubuntu endpoints sending Sysmon and system telemetry, **MITRE ATT&CK emulation with Atomic Red Team**, and a custom **React dashboard** built on the Wazuh API.
-
-**My part:** the Ubuntu endpoint. I enrolled the Wazuh agent, ran ATT&CK techniques on Linux (SSH brute force `T1110.001` with Hydra and local account creation `T1136.001`), and verified that the logs reached the manager.
-
-**Technologies:** Wazuh · AWS EC2 · Sysmon · Atomic Red Team · MITRE ATT&CK · React
-
-🔗 [View on GitHub](https://github.com/YusufWardany/depi-ir-Adversary-Emulation-Detection-Platform)
-
----
-
-### 🌐 FortiGate Secure Network Lab
-**Hands-on lab · Firewall & network security**
-
-<p align="center">
-  <img src="https://github.com/YusufWardany/FortiGate-Secure-Branch-Network/raw/main/screenshots/topology/eve-ng-topology.jpg" alt="EVE-NG topology with three FortiGate appliances and four Linux endpoints" width="85%" />
-</p>
-
-A FortiGate and EVE-NG lab (three FortiGate appliances, four Linux endpoints) combined with a Blue Team workflow:
-
-- **Forward Traffic log triage:** reading allow/deny decisions by source, destination, service and policy.
-- **Web Filter validation:** a controlled request confirmed that the local static URL filter blocks the tested site.
-- **Policy, interface and routing review** to understand the context behind each traffic decision.
-
-The write-up documents exactly what the evidence proves and what it doesn't, including a limitations section.
-
-**Technologies:** FortiGate · EVE-NG · Firewall Policies · Web Filtering · Linux
-
-🔗 [View on GitHub](https://github.com/YusufWardany/FortiGate-Secure-Branch-Network)
-
----
-
-### 📡 IoT Network Intrusion Detection & Attack Analytics
-**Data Mining project · Machine learning on network traffic**
-
-<p align="center">
-  <img src="https://github.com/YusufWardany/ton-iot-network-intrusion-detection-attack-analytics/raw/main/docs/readme/hero.png" alt="IoT intrusion detection dashboard overview" width="85%" />
-</p>
-
-Machine learning that detects attacks in IoT network traffic, with an interactive **Streamlit** dashboard to explore every result. Built on the **TON_IoT** dataset (211,043 flows, 48 features).
-
-- **Attack vs normal** classification with Random Forest.
-- **Attack-type** classification: scanning, DDoS, DoS, injection, password, backdoor, XSS, ransomware, MITM.
-- **Unsupervised anomaly detection** with Isolation Forest.
-- **13-page dashboard:** live traffic replay, alert center, What-If simulator, and file scoring.
-
-**Results:** F1 of **0.999** for attack vs normal, with **0.45%** false alarms, measured on 38,095 flows not seen during training.
-
-**Technologies:** Python · scikit-learn · pandas · Streamlit · Plotly · pytest · GitHub Actions
-
-🔗 [Live demo](https://yusufwardany-ton-iot-network-intrusion-detection-att-app-3fjv28.streamlit.app/) · [GitHub](https://github.com/YusufWardany/ton-iot-network-intrusion-detection-attack-analytics)
+**🚧 In progress:** 🤖 AI-enabled edge intrusion detection for IoT (Raspberry Pi, ESP32, MQTT) · 🧭 CyberLab Copilot, an evidence-driven investigation platform for Wazuh, YARA and MITRE ATT&CK.
 
 ---
 
-### 🕸️ SOC Lateral Movement & Attack Scope Analyzer
-**AIE111 final project · Alamein International University**
-
-<p align="center">
-  <img src="https://github.com/YusufWardany/SOC-Lateral-Movement-Analyzer/raw/main/screenshots/web_01_overview.png" alt="SOC Lateral Movement Analyzer dashboard" width="85%" />
-</p>
-
-An interactive browser dashboard that answers two questions a SOC analyst asks right after a workstation is compromised:
-
-1. **How far can the attacker spread?** Attack scope and exposure, using **BFS**.
-2. **What is the cheapest route to a critical asset?** Using **Uniform Cost Search**.
-
-It models a company network as a weighted graph and shows BFS and UCS side by side on a live network map. In the benchmark, UCS found routes with a total cost of **64 vs 79** for BFS, at the price of checking more states.
-
-It is an educational simulation: it doesn't monitor real traffic or detect live intrusions.
-
-**Technologies:** Python (standard library only) · HTML/CSS/JS · GitHub Actions (16 automated tests)
-
-🔗 [View on GitHub](https://github.com/YusufWardany/SOC-Lateral-Movement-Analyzer)
-
----
-
-### 🤖 AI-Enabled Edge Intrusion Detection for IoT
-**Graduation project · In progress**
-
-An edge IDS running on a Raspberry Pi that monitors an IoT testbed (an ESP32-based cooling system communicating over MQTT) and feeds a SOC-style dashboard, combining traffic analysis, rule-based detection, and an AI model.
-
-### 🧭 CyberLab Copilot
-**In development**
-
-An evidence-driven investigation platform built around evidence, IOCs, entities, timelines, and cases, designed to work with Wazuh, YARA, and MITRE ATT&CK, with an AI assistant that supports the analyst but never acts on its own.
-
----
-
-## ⚙️ Technical Skills & Tools
+## ⚙️ Skills & Tools
 
 | Domain | Technologies & Skills |
 |:--|:--|
-| 🛡️ SIEM & Monitoring | Wazuh, Sysmon, Splunk, ELK |
-| 🔎 Detection & Investigation | MITRE ATT&CK, Atomic Red Team, IOC Analysis, Log Analysis |
+| 📡 SIEM & Monitoring | Wazuh, Sysmon, Splunk, ELK |
+| 🕵️ Detection & Investigation | MITRE ATT&CK, Atomic Red Team, IOC analysis, log analysis, threat hunting |
 | 🌐 Network Security | FortiGate, Wireshark, tcpdump, TCP/IP, DNS, HTTP/S |
-| 💻 Systems | Windows, Linux (Ubuntu), SSH |
+| 🖥️ Systems | Windows, Linux (Ubuntu), SSH |
 | ☁️ Infrastructure | AWS EC2, VMware vSphere, EVE-NG |
-| 🧑‍💻 Programming | Python (Streamlit dashboards, ML with scikit-learn), Bash, Java |
+| 🐍 Programming | Python (Streamlit, scikit-learn), Bash, Java |
+| 🤝 Soft skills | Teamwork, technical presentation, critical thinking, structured problem-solving, time management, adaptability, technical documentation |
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,bash,linux,aws,react,java,git,github,githubactions&theme=dark" alt="Tools" />
+</p>
 
 ---
 
-## 🎓 Training Programs
+## 🎓 Training & Certifications
 
-<!-- TODO: add the month/year for each item from LinkedIn, for example "DEPI (Mar 2026 – Jun 2026)" -->
-- **DEPI:** Cyber Security Incident Response Analyst Training (completed).
-- **NTI:** CCNA v7 (120 hours).
-- **NTI Creativa:** Fortinet Cybersecurity (90 hours).
-- **NTI:** VMware vSphere 8 ICM (72 hours).
+| Program | Provider | When |
+|:--|:--|:--|
+| 🏅 Cyber Security Incident Response Analyst | DEPI | Nov 2025 – Jul 2026 |
+| 🔥 Fortinet Cybersecurity, 90 hours | NTI Creativa | Oct 2026 – Dec 2026 |
+| 🖥️ VMware vSphere 8 ICM, 72 hours | NTI | Aug 2026 – Sep 2026 |
+| 🌐 CCNA v7, 120 hours | NTI | Jun 2026 – Aug 2026 |
+| ⭐ Forward Program (problem-solving, communication, adaptability) | McKinsey & Company | May 2024 – Jul 2024 |
+| 📘 eCIR and eCTHP learning tracks (in progress) | INE | |
+| 🎖️ Cybersecurity Analyst Professional Certificate | IBM | |
+| ☁️ Cloud Foundations | AWS Academy | |
 
-## 🌍 Global Platforms & Certifications
+---
 
-- **INE:** eCIR and eCTHP learning tracks (in progress).
-- **IBM:** Cybersecurity Analyst Professional Certificate.
-- **AWS Academy:** Cloud Foundations.
-- **Hands-on labs:** [TryHackMe](https://tryhackme.com/p/YusufWardany) · [CyberDefenders](https://cyberdefenders.org/p/yusuf.yasser5454) · [LetsDefend](https://app.letsdefend.io/user/YusufWardany).
+## 🎤 Community & Moments
 
-## 🎤 Community
+Speaker at the **IEEE AIU Digital Forensics & Incident Response (DFIR) workshop**, December 2026.
 
-- Presented at the **IEEE AIU Digital Forensics & Incident Response (DFIR) workshop** (December 2026).
-
-<!-- TODO: upload your workshop photos to this profile repo under assets/community/, then remove the comment markers around this block to show them.
-<p align="center">
-  <img src="assets/community/dfir-workshop-1.jpg" alt="Presenting at the IEEE AIU DFIR workshop" width="48%" />
-  <img src="assets/community/dfir-workshop-2.jpg" alt="IEEE AIU DFIR workshop" width="48%" />
-</p>
--->
-
+<table>
+<tr>
+<td width="25%"><img src="assets/community/dfir-workshop.jpg" alt="Poster of the DFIR workshop presented at IEEE AIU" /></td>
+<td width="25%"><img src="assets/community/fortinet-presenting.jpg" alt="Presenting a FortiGate lab on the big screen" /></td>
+<td width="25%"><img src="assets/community/fortinet-cohort.jpg" alt="The Fortinet training group at NTI Creativa" /></td>
+<td width="25%"><img src="assets/community/creativa.jpg" alt="At NTI Creativa in Alexandria" /></td>
+</tr>
+<tr align="center">
+<td><sub>🎤 DFIR workshop</sub></td>
+<td><sub>🔥 FortiGate lab demo</sub></td>
+<td><sub>👥 Fortinet cohort</sub></td>
+<td><sub>📍 NTI Creativa</sub></td>
+</tr>
+</table>
 
 ---
 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YusufWardany&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" alt="Yusuf's GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YusufWardany&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YusufWardany&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </p>
 
 ---
 
 ## 📫 Let's Connect
 
-I'm open to opportunities in **SOC Analysis, Blue Team Operations, and Incident Response**.
+Open to opportunities in **SOC analysis, Blue Team operations and incident response**.
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/yusuf-wardany-8b5212296">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:yusuf.yasser5454@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/YusufWardany">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" />
-  </a>
+  <a href="https://www.linkedin.com/in/yusuf-wardany-8b5212296"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://x.com/Yusuf_Wardany"><img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="mailto:yusuf.yasser5454@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<!-- PORTFOLIO (uncomment after deploy)
+  <a href="PORTFOLIO_URL_HERE"><img src="https://img.shields.io/badge/Portfolio-Visit-22D3EE?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+-->
 </p>
 
----
-
 <p align="center">
-  <b>Follow the evidence. Document it clearly. Defend like a Blue Teamer. 🛡️</b>
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0b1a45&section=footer&text=Follow%20the%20evidence.%20Document%20it%20clearly.&fontSize=18&fontColor=22d3ee&fontAlignY=65" alt="Follow the evidence. Document it clearly. Defend like a Blue Teamer." width="100%" />
 </p>
