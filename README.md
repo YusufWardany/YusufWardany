@@ -1,12 +1,14 @@
 # Hi, I'm Yusuf Wardany 👋
 
-### 🛡️ Blue Team | SOC Operations | Incident Response
+### 🛡️ Blue Team | SOC Operations | Incident Response | Threat Hunting
 
 **Computer Engineering · Cybersecurity**
 
-> *Understand the attack. Follow the evidence. Strengthen the defense.*
+> *Think like an attacker. Analyze like an engineer. Defend like a Blue Teamer.*
 
-I'm a Computer Engineering student focused on **defensive security**. I like going beyond the alert itself: reading logs, understanding endpoint and network behavior, and connecting the evidence to explain what actually happened.
+I'm a **Computer Engineer** focused on **cybersecurity**, with a strong interest in Blue Team operations, threat detection, and incident investigation.
+
+I'm always curious about what's happening behind a security alert. I enjoy analyzing logs, investigating suspicious activity, understanding attack techniques, and connecting the evidence to build a clearer picture of what happened.
 
 I learn by doing, so most of my work here comes from hands-on labs, team projects, and tools I built to investigate and detect suspicious activity.
 
@@ -16,9 +18,9 @@ I learn by doing, so most of my work here comes from hands-on labs, team project
 
 - **SOC Operations:** security monitoring, alert triage, log analysis, incident investigation.
 - **Incident Response:** investigation workflow, evidence analysis, incident handling.
-- **Threat Detection:** endpoint telemetry, IOC analysis, MITRE ATT&CK mapping.
+- **Threat Detection & Hunting:** endpoint telemetry, IOC analysis, MITRE ATT&CK mapping.
 - **Network Security:** traffic analysis, firewall policies, network defense.
-- **Digital Forensics:** Windows and Linux security fundamentals, endpoint investigation.
+- **Digital Forensics:** Windows and Linux security fundamentals, endpoint investigation, malware analysis basics.
 
 **Currently:** working through INE's eCIR and eCTHP learning tracks, and building my graduation project.
 
@@ -26,17 +28,21 @@ I learn by doing, so most of my work here comes from hands-on labs, team project
 
 ## 🧪 Hands-on SOC & IR Labs
 
+I keep sharpening my investigation skills on the main Blue Team training platforms: alert investigations, log and network analysis, and incident response scenarios. My public profiles are below.
+
 <p>
-  <img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge" alt="TryHackMe" />
-  <img src="https://img.shields.io/badge/CyberDefenders-1F6FEB?style=for-the-badge" alt="CyberDefenders" />
-  <img src="https://img.shields.io/badge/LetsDefend-0A66C2?style=for-the-badge" alt="LetsDefend" />
-  <img src="https://img.shields.io/badge/INE-E4002B?style=for-the-badge" alt="INE" />
+  <a href="https://tryhackme.com/p/YusufWardany">
+    <img src="https://img.shields.io/badge/TryHackMe-Profile-212C42?style=for-the-badge&amp;logo=tryhackme&amp;logoColor=white" alt="TryHackMe profile" />
+  </a>
+  <a href="https://cyberdefenders.org/p/yusuf.yasser5454">
+    <img src="https://img.shields.io/badge/CyberDefenders-Profile-1F6FEB?style=for-the-badge" alt="CyberDefenders profile" />
+  </a>
+  <a href="https://app.letsdefend.io/user/YusufWardany">
+    <img src="https://img.shields.io/badge/LetsDefend-Profile-0A66C2?style=for-the-badge" alt="LetsDefend profile" />
+  </a>
 </p>
 
-My lab write-ups are the best place to see how I actually work. Each one covers the scenario, the investigation steps, the evidence I found, and what I took away from it, across **TryHackMe, CyberDefenders, LetsDefend and INE**.
-
-<!-- TODO: replace the link below with your labs repo name -->
-👉 **[Browse all lab write-ups](https://github.com/YusufWardany/REPLACE-WITH-LABS-REPO)**
+I'm also working through **INE's eCIR and eCTHP** tracks (see below).
 
 ---
 
@@ -162,7 +168,7 @@ An evidence-driven investigation platform built around evidence, IOCs, entities,
 - **INE:** eCIR and eCTHP learning tracks (in progress).
 - **IBM:** Cybersecurity Analyst Professional Certificate.
 - **AWS Academy:** Cloud Foundations.
-- **Hands-on labs:** **TryHackMe**, **CyberDefenders** and **LetsDefend**, with write-ups in my [labs repository](https://github.com/YusufWardany/REPLACE-WITH-LABS-REPO).
+- **Hands-on labs:** [TryHackMe](https://tryhackme.com/p/YusufWardany) · [CyberDefenders](https://cyberdefenders.org/p/yusuf.yasser5454) · [LetsDefend](https://app.letsdefend.io/user/YusufWardany).
 
 ## 🎤 Community
 
