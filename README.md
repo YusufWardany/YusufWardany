@@ -46,7 +46,7 @@ My lab write-ups are the best place to see how I actually work. Each one covers 
 **Team project · DEPI Incident Response training**
 
 <p align="center">
-  <img src="https://github.com/YusufWardany/depi-ir-Adversary-Emulation-Detection-Platform/raw/main/assets/SentinelView_Banner.jpeg" alt="SentinelView banner" width="85%" />
+  <img src="https://github.com/YusufWardany/depi-ir-Adversary-Emulation-Detection-Platform/raw/main/docs/assets/gui_1.png" alt="SentinelView dashboard" width="85%" />
 </p>
 
 An end-to-end detection lab: a **Wazuh SIEM on AWS EC2**, Windows 11 and Ubuntu endpoints sending Sysmon and system telemetry, **MITRE ATT&CK emulation with Atomic Red Team**, and a custom **React dashboard** built on the Wazuh API.
@@ -149,20 +149,32 @@ An evidence-driven investigation platform built around evidence, IOCs, entities,
 
 ---
 
-## 🎓 Training & Professional Development
+## 🎓 Training Programs
 
 <!-- TODO: add the month/year for each item from LinkedIn, for example "DEPI (Mar 2026 – Jun 2026)" -->
 - **DEPI:** Cyber Security Incident Response Analyst Training (completed).
 - **NTI:** CCNA v7 (120 hours).
 - **NTI Creativa:** Fortinet Cybersecurity (90 hours).
 - **NTI:** VMware vSphere 8 ICM (72 hours).
+
+## 🌍 Global Platforms & Certifications
+
+- **INE:** eCIR and eCTHP learning tracks (in progress).
 - **IBM:** Cybersecurity Analyst Professional Certificate.
 - **AWS Academy:** Cloud Foundations.
-- **INE:** eCIR and eCTHP learning tracks (in progress).
+- **Hands-on labs:** **TryHackMe**, **CyberDefenders** and **LetsDefend**, with write-ups in my [labs repository](https://github.com/YusufWardany/REPLACE-WITH-LABS-REPO).
 
 ## 🎤 Community
 
 - Presented at the **IEEE AIU Digital Forensics & Incident Response (DFIR) workshop** (December 2026).
+
+<!-- TODO: upload your workshop photos to this profile repo under assets/community/, then remove the comment markers around this block to show them.
+<p align="center">
+  <img src="assets/community/dfir-workshop-1.jpg" alt="Presenting at the IEEE AIU DFIR workshop" width="48%" />
+  <img src="assets/community/dfir-workshop-2.jpg" alt="IEEE AIU DFIR workshop" width="48%" />
+</p>
+-->
+
 
 ---
 
