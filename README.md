@@ -33,6 +33,7 @@
   <a href="#focus">Focus</a> ·
   <a href="#labs">Labs</a> ·
   <a href="#projects">Projects</a> ·
+  <a href="#security">Security</a> ·
   <a href="#skills">Skills</a> ·
   <a href="#training">Training</a> ·
   <a href="#community">Community</a> ·
@@ -43,7 +44,8 @@
   <img src="https://img.shields.io/badge/DEPI_IR_training-9_months-2563eb?style=flat-square&labelColor=0b1a45" alt="DEPI incident response training, 9 months" />
   <img src="https://img.shields.io/badge/NTI_courses-282_hours-2563eb?style=flat-square&labelColor=0b1a45" alt="NTI courses, 282 hours" />
   <img src="https://img.shields.io/badge/IDS_F1_score-0.999-2563eb?style=flat-square&labelColor=0b1a45" alt="IoT intrusion detection F1 score 0.999" />
-  <img src="https://img.shields.io/badge/Featured_projects-4-2563eb?style=flat-square&labelColor=0b1a45" alt="4 featured projects" />
+  <img src="https://img.shields.io/badge/Projects-11-2563eb?style=flat-square&labelColor=0b1a45" alt="11 projects" />
+  <img src="https://img.shields.io/badge/SecureShop_pen_test-7%2F7_blocked-0e7c86?style=flat-square&labelColor=0b1a45" alt="SecureShop penetration test, 7 of 7 attacks blocked" />
   <img src="https://img.shields.io/badge/DFIR_workshop-speaker-2563eb?style=flat-square&labelColor=0b1a45" alt="DFIR workshop speaker" />
 </p>
 
@@ -110,6 +112,8 @@ Alert investigations, log and network analysis, and incident response scenarios 
   <a href="https://app.letsdefend.io/user/YusufWardany"><img src="https://img.shields.io/badge/LetsDefend-Profile-2563eb?style=for-the-badge&labelColor=0b1a45" alt="LetsDefend" /></a>
 </p>
 
+📓 My write-ups live in <a href="https://github.com/YusufWardany/Yusuf-Blue-Team-Labs"><b>Yusuf-Blue-Team-Labs</b></a>, organized into threat hunting, incident response, detection engineering, threat intelligence and cloud security.
+
 ---
 
 <a id="projects"></a>
@@ -152,6 +156,59 @@ Models a company network as a weighted graph and compares BFS with Uniform Cost 
 <sub>Python · BFS · Uniform cost search · GitHub Actions</sub><br>
 <a href="https://github.com/YusufWardany/SOC-Lateral-Movement-Analyzer">View on GitHub</a>
 </td>
+</tr>
+</table>
+
+<a id="security"></a>
+
+### 🔐 Security engineering: SecureShop
+
+A security-first online store (React, Express, SQLite) built by a team of three, then attacked by the team itself. The penetration test report dated **May 3, 2026** shows **7 of 7 attacks blocked**, each with a screenshot and the code that stops it.
+
+<div align="center">
+
+<table>
+<tr align="center">
+<td><img src="assets/projects/ss-sqli.jpg" height="230" alt="SecureShop login form after the SQL injection payload, answering only Invalid email or password" /><br><sub>💉 SQL injection: payload treated as a literal string</sub></td>
+<td><img src="assets/projects/ss-xss.jpg" height="230" alt="SecureShop shop page where the stored XSS test product shows as plain text and no script ran" /><br><sub>🧨 Stored XSS: script stripped, nothing executed</sub></td>
+<td><img src="assets/projects/ss-lock.jpg" height="230" alt="SecureShop login showing the too many attempts lockout message" /><br><sub>🔒 Brute force: locked for 15 minutes</sub></td>
+</tr>
+</table>
+
+</div>
+
+| Attack | Result | Control that stops it |
+|:--|:--|:--|
+| 💉 SQL injection on login | Payload treated as a literal string | Parameterized queries |
+| 🧨 Stored XSS in a product description | Script tag stripped | DOMPurify, Helmet, input escaping |
+| 🎭 CSRF on every POST endpoint | `403` without a token | `csurf` tokens |
+| 🚪 Authentication bypass | `401` without JWT, `403` for a customer | JWT in HttpOnly cookie, RBAC middleware |
+| 👑 Privilege escalation at registration | Role forced to `Customer` | Role never read from the client |
+| 🔨 Brute force on login | `423` after 5 attempts, even for the right password | Account lockout and rate limiter |
+| 🕳️ Error leakage | Generic messages only | Global error handler |
+
+```mermaid
+%{init: {'theme': 'base', 'themeVariables': {'primaryColor': '#0b1a45', 'primaryTextColor': '#e8eeff', 'primaryBorderColor': '#22d3ee', 'lineColor': '#5b92ff', 'fontFamily': 'monospace'}}}%
+flowchart LR
+    R["Request"] --> L["Rate limit<br/>+ lockout"] --> C["CSRF<br/>token"] --> J["JWT<br/>+ role check"] --> V["Validation"] --> Q["Parameterized<br/>query"] --> O["Sanitized<br/>output"]
+```
+
+<sub>Stack: React · Node.js · Express · SQLite · JWT · bcrypt · Helmet · [Repository](https://github.com/YusufWardany/secure-mini-ecommerce)</sub>
+
+### 🧰 More projects
+
+<table>
+<tr valign="top">
+<td width="50%"><h4>🔐 Secure chat over TLS</h4><sub>Java sockets · course project</sub><br>TLS through a JKS keystore, a fixed thread pool, a round-robin load balancer, a proxy and file transfer. <a href="https://github.com/YusufWardany/Advanced-Socket-Programming-in-Java---Multi-Threaded-Secure-Chat-Application-network-course-">GitHub</a></td>
+<td width="50%"><h4>🔑 Secure QR messenger</h4><sub>Python · cryptography course</sub><br>AES-256-CBC with a random IV, Base64 into a QR code, login with a 30 second lockout after 3 wrong tries. Known limit: key from plain SHA-256, PBKDF2 would be stronger. <a href="https://github.com/YusufWardany/QR-Code-Secret-Messages-CryptoProj-">GitHub</a></td>
+</tr>
+<tr valign="top">
+<td width="50%"><img src="assets/projects/gr-dash.jpg" height="150" alt="Smart Garage live dashboard with two spots, one available and one occupied" /><br><h4>☁️ Smart Garage on AWS IoT</h4><sub>Raspberry Pi · MQTT over TLS · Terraform</sub><br>Two ultrasonic sensors, LEDs, AWS IoT Core, an S3 dashboard behind Cognito and SNS alerts. <a href="https://github.com/YusufWardany/SmartGarage_IOT_Proj">GitHub</a></td>
+<td width="50%"><img src="assets/projects/cr-gui.jpg" height="150" alt="Parallel web crawler JavaFX control panel with settings and a live crawl log" /><br><h4>⚡ Parallel web crawler</h4><sub>Java · JavaFX · Team Ragnarok</sub><br>50 pages in 30.3 s sequential vs 8.0 s on 6 threads, a <b>3.78x</b> speedup. <a href="https://github.com/YusufWardany/Web-Crawlers-Parallel-prog-">GitHub</a></td>
+</tr>
+<tr valign="top">
+<td width="50%"><img src="assets/projects/fr-lr.jpg" height="150" alt="Confusion matrix of the logistic regression model on the test set" /><br><h4>💳 Credit card fraud detection</h4><sub>Python · scikit-learn</sub><br>Logistic regression reached 92.11% test accuracy (83 of 95 frauds caught, 3 false alarms). The decision tree overfit at 100% train, 88.95% test. <a href="https://github.com/YusufWardany/MLProj-CreditCardFraudDetection-">GitHub</a></td>
+<td width="50%"><h4>🚦 Cairo transportation optimization</h4><sub>Python · Streamlit · Folium</sub><br>MST, Dijkstra, A*, dynamic programming and greedy algorithms on a road network. <a href="https://github.com/YusufWardany/Smart-City-Transportation-Network-Optimization-Project-Algorithms-course-">GitHub</a></td>
 </tr>
 </table>
 
@@ -240,11 +297,11 @@ flowchart LR
 | Domain | Technologies & Skills |
 |:--|:--|
 | 📡 **SIEM & Monitoring** | <img src="https://img.shields.io/badge/Wazuh-12307a?style=flat-square" alt="Wazuh" /> <img src="https://img.shields.io/badge/Sysmon-12307a?style=flat-square" alt="Sysmon" /> <img src="https://img.shields.io/badge/Splunk-12307a?style=flat-square" alt="Splunk" /> <img src="https://img.shields.io/badge/ELK-12307a?style=flat-square" alt="ELK" /> |
-| 🕵️ **Detection & Investigation** | <img src="https://img.shields.io/badge/MITRE_ATT%26CK-2563eb?style=flat-square" alt="MITRE ATT&CK" /> <img src="https://img.shields.io/badge/Atomic_Red_Team-2563eb?style=flat-square" alt="Atomic Red Team" /> <img src="https://img.shields.io/badge/IOC_analysis-2563eb?style=flat-square" alt="IOC analysis" /> <img src="https://img.shields.io/badge/Log_analysis-2563eb?style=flat-square" alt="Log analysis" /> <img src="https://img.shields.io/badge/Threat_hunting-2563eb?style=flat-square" alt="Threat hunting" /> |
+| 🕵️ **Detection & Investigation** | <img src="https://img.shields.io/badge/MITRE_ATT%26CK-2563eb?style=flat-square" alt="MITRE ATT&CK" /> <img src="https://img.shields.io/badge/Atomic_Red_Team-2563eb?style=flat-square" alt="Atomic Red Team" /> <img src="https://img.shields.io/badge/OWASP_Top_10-2563eb?style=flat-square" alt="OWASP Top 10" /> <img src="https://img.shields.io/badge/IOC_analysis-2563eb?style=flat-square" alt="IOC analysis" /> <img src="https://img.shields.io/badge/Log_analysis-2563eb?style=flat-square" alt="Log analysis" /> <img src="https://img.shields.io/badge/Threat_hunting-2563eb?style=flat-square" alt="Threat hunting" /> |
 | 🌐 **Network Security** | <img src="https://img.shields.io/badge/FortiGate-0e7c86?style=flat-square" alt="FortiGate" /> <img src="https://img.shields.io/badge/Wireshark-0e7c86?style=flat-square" alt="Wireshark" /> <img src="https://img.shields.io/badge/tcpdump-0e7c86?style=flat-square" alt="tcpdump" /> <img src="https://img.shields.io/badge/TCP%2FIP-0e7c86?style=flat-square" alt="TCP/IP" /> <img src="https://img.shields.io/badge/DNS-0e7c86?style=flat-square" alt="DNS" /> <img src="https://img.shields.io/badge/HTTP%2FS-0e7c86?style=flat-square" alt="HTTP/S" /> |
 | 🖥️ **Systems** | <img src="https://img.shields.io/badge/Windows-12307a?style=flat-square" alt="Windows" /> <img src="https://img.shields.io/badge/Linux_%28Ubuntu%29-12307a?style=flat-square" alt="Linux (Ubuntu)" /> <img src="https://img.shields.io/badge/SSH-12307a?style=flat-square" alt="SSH" /> |
-| ☁️ **Infrastructure** | <img src="https://img.shields.io/badge/AWS_EC2-2563eb?style=flat-square" alt="AWS EC2" /> <img src="https://img.shields.io/badge/VMware_vSphere-2563eb?style=flat-square" alt="VMware vSphere" /> <img src="https://img.shields.io/badge/EVE--NG-2563eb?style=flat-square" alt="EVE-NG" /> |
-| 🐍 **Programming** | <img src="https://img.shields.io/badge/Python-0e7c86?style=flat-square" alt="Python" /> <img src="https://img.shields.io/badge/Streamlit-0e7c86?style=flat-square" alt="Streamlit" /> <img src="https://img.shields.io/badge/scikit--learn-0e7c86?style=flat-square" alt="scikit-learn" /> <img src="https://img.shields.io/badge/Bash-0e7c86?style=flat-square" alt="Bash" /> <img src="https://img.shields.io/badge/Java-0e7c86?style=flat-square" alt="Java" /> |
+| ☁️ **Infrastructure** | <img src="https://img.shields.io/badge/AWS_EC2-2563eb?style=flat-square" alt="AWS EC2" /> <img src="https://img.shields.io/badge/VMware_vSphere-2563eb?style=flat-square" alt="VMware vSphere" /> <img src="https://img.shields.io/badge/EVE--NG-2563eb?style=flat-square" alt="EVE-NG" /> <img src="https://img.shields.io/badge/Terraform-2563eb?style=flat-square" alt="Terraform" /> <img src="https://img.shields.io/badge/AWS_IoT_Core-2563eb?style=flat-square" alt="AWS IoT Core" /> |
+| 🐍 **Programming** | <img src="https://img.shields.io/badge/Python-0e7c86?style=flat-square" alt="Python" /> <img src="https://img.shields.io/badge/Streamlit-0e7c86?style=flat-square" alt="Streamlit" /> <img src="https://img.shields.io/badge/scikit--learn-0e7c86?style=flat-square" alt="scikit-learn" /> <img src="https://img.shields.io/badge/Bash-0e7c86?style=flat-square" alt="Bash" /> <img src="https://img.shields.io/badge/Java-0e7c86?style=flat-square" alt="Java" /> <img src="https://img.shields.io/badge/Node.js-0e7c86?style=flat-square" alt="Node.js" /> <img src="https://img.shields.io/badge/JavaScript-0e7c86?style=flat-square" alt="JavaScript" /> |
 | 🤝 **Soft skills** | Teamwork, technical presentation, critical thinking, structured problem-solving, time management, adaptability, technical documentation, attention to detail |
 
 <p align="center">
